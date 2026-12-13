@@ -1,0 +1,76 @@
+{
+  "template": "tracked_vehicle",
+  "kind": "unit",
+  "class": "tracked_vehicle",
+  "status": "wip",
+  "model": {
+    "glb": "res://assets/models/units/u_heavy_v01_wip.glb",
+    "source_pack": "art-source/artist-drop/01_units/vehicles/u_heavy_v01_wip/",
+    "pipeline_key": "heavy_siege_tank",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 4.11,
+    "length_m": 10.4,
+    "width_m": 3.64,
+    "team_material": "paint_crimson"
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "hull",
+      "turret": "turret",
+      "gun_elevation": "gun_elevation",
+      "barrel_recoil": "barrel_recoil",
+      "wheels_l": "wheels_L",
+      "wheels_r": "wheels_R"
+    },
+    "sockets": {
+      "muzzle": "socket_muzzle"
+    },
+    "muzzle_forward_m": 6.56,
+    "muzzle_height_m": 1.97
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": "move",
+      "loop": true,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": "deploy",
+      "loop": false,
+      "hold_end": true
+    },
+    "undeploy": {
+      "clip": "undeploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "UNITS",
+    "id": "heavy"
+  },
+  "sounds": {
+    "fire": "cannon_tank",
+    "destroyed": "explosion"
+  },
+  "footprint": null,
+  "notes": "Heavy armor, 10.4 m overall (gun shortened, hull ~7.3 m). 7,568 tris, 31 bones, 6 clips at 24 fps. Same values as godot/resources/unit_models.json on PR #5. Sound names are placeholders for AudioBus."
+}

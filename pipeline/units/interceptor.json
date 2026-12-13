@@ -1,0 +1,272 @@
+{
+  "unit_key": "interceptor",
+  "game_id": "interceptor",
+  "title": "Interceptor battery",
+  "model_name": "Meshy air-defence turret on bunker plinth (Sami upload, 7 Dec 2026), scaled to fill the 3x3 Interceptor battery footprint",
+  "category": "building",
+  "domain": "building",
+  "unit_class": "static_defence",
+  "prefix": "b",
+  "manifest_id": "046",
+  "priority": "P1",
+  "version": 1,
+  "status": "wip",
+  "drop_subfolder": "02_buildings/defense",
+  "source": {
+    "type": "glb",
+    "path": "/workspace/neworder-3d/incoming/neworder_air_defense_turret_source_v1.glb",
+    "real_size": {
+      "mode": "footprint_m",
+      "value_m": 26.1
+    },
+    "real_size_note": "Interceptor battery is 3x3 tiles (game_data.json BUILDINGS.interceptor w=3,h=3; 1 tile = 10 m, Scale.gd) = 30 m. Plinth scaled to 26.1 m = 87 percent of the footprint so it reads at game zoom. Geometry config (part boxes, bisect planes, pivots) stays in the 4.2 m authoring size; ingest applies K x6.214 before rigging (meshes, pivots, sockets, location keys).",
+    "forward_axis": "+X",
+    "forward_note": "Forward = the raised (launch) end of the two missile pods. In the raw scan (Blender axes after glTF import) that end points +X; the big blue emblem panel is on the rear (-X) face.",
+    "origin": "base_bbox_centre",
+    "origin_band_m": [
+      0.0,
+      0.5
+    ],
+    "predecimate_tris": 140000,
+    "parts": [
+      {
+        "name": "radar",
+        "bone": "radar_spin",
+        "tris": 500,
+        "box": [
+          [
+            0.45,
+            0.45,
+            3.03
+          ],
+          [
+            1.6,
+            1.6,
+            9.0
+          ]
+        ],
+        "note": "sensor head + antenna on top of the mast"
+      },
+      {
+        "name": "gun",
+        "bone": "gun_elevation",
+        "tris": 3000,
+        "box": [
+          [
+            -9,
+            -9,
+            1.5
+          ],
+          [
+            9,
+            0.78,
+            9
+          ]
+        ],
+        "half_spaces": [
+          [
+            [
+              0.0,
+              -1.22,
+              1.8
+            ],
+            [
+              0.0,
+              -0.077,
+              0.997
+            ],
+            0.0
+          ]
+        ],
+        "note": "launcher: both missile pods + the dark lower housing with the upper half of the trunnion hub (one rigid box); cut by a plane just under the housing"
+      },
+      {
+        "name": "turret",
+        "bone": "turret",
+        "tris": 2100,
+        "box": [
+          [
+            -9,
+            -9,
+            1.055
+          ],
+          [
+            9,
+            9,
+            9
+          ]
+        ],
+        "note": "yoke, cradle plate, mast block and mast (everything above the plinth top)"
+      },
+      {
+        "name": "base",
+        "bone": "base",
+        "tris": 2000,
+        "box": [
+          [
+            -9,
+            -9,
+            -1
+          ],
+          [
+            9,
+            9,
+            9
+          ]
+        ],
+        "note": "bunker plinth"
+      }
+    ],
+    "bisect_planes": [
+      [
+        [
+          0,
+          0,
+          1.055
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          3.03
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          0.0,
+          -1.22,
+          1.8
+        ],
+        [
+          0.0,
+          -0.077,
+          0.997
+        ],
+        0.0
+      ],
+      [
+        [
+          0,
+          0.78,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    ],
+    "pivots": {
+      "turret": [
+        0.0,
+        0.0,
+        1.055
+      ],
+      "gun_elevation": [
+        0.0,
+        -0.47,
+        1.85
+      ],
+      "radar_spin": "auto_part_base:radar"
+    },
+    "sockets": {
+      "part": "gun",
+      "axis_deg_from_y": 30.0,
+      "split_x": true,
+      "names": [
+        "socket_muzzle_L",
+        "socket_muzzle_R"
+      ],
+      "pod_half_thickness_m": 0.25
+    },
+    "bake": {
+      "size": 2048,
+      "mr_size": 1024,
+      "normal_size": 2048,
+      "extrusion": 0.04,
+      "max_ray": 0.2,
+      "margin": 6
+    },
+    "team_mask": {
+      "hue_ranges_deg": [
+        [
+          165,
+          200
+        ],
+        [
+          205,
+          240
+        ]
+      ],
+      "sat_min": 0.28,
+      "val_min": 0.12,
+      "size": 1024
+    },
+    "rest_note": "Rest pose = as scanned: pods raised 30 deg, facing +Y (Blender) / +Z (glTF).",
+    "cap_parts": [
+      {
+        "part": "base",
+        "z_min": 1.0,
+        "ref_z": [
+          0.98,
+          1.06
+        ]
+      }
+    ],
+    "authoring_footprint_m": 4.2
+  },
+  "rig": "AirDefTurret_Rig",
+  "body_bone": "base",
+  "rest_action": null,
+  "skip_actions": [
+    "move"
+  ],
+  "keep_textures": true,
+  "skip_reduce": true,
+  "footprint_objects": [
+    "base"
+  ],
+  "showcase_actions": [],
+  "drop_objects": [],
+  "drop_collections": [],
+  "action_map": {},
+  "tri_target": 7600,
+  "tri_budget": 8000,
+  "sprite_class": "bldg_turret",
+  "sprite_name": "interceptor",
+  "sprite_rotate": "bone:turret",
+  "sprite_scale": "fit",
+  "game_footprint_tiles": 3,
+  "sprite_supersample": 2,
+  "sprite_samples": 8,
+  "sprite_clip_ok": [],
+  "team_materials": [],
+  "deployed_strip": false,
+  "glb_checks": {
+    "length_along_z": false,
+    "plus_z_forward_extent": false
+  },
+  "pose_sheet": true,
+  "sprite_pivot_forward_m": 0.0,
+  "sprites": false,
+  "preview_8dir": true,
+  "preview_ortho_m": 43.5,
+  "preview_target_z": 9.32,
+  "manifest_note": "Meshy SAM turret; rigged static defence; plinth 26.1 m (87% of the 3x3 tile); {tris} tris; 3D only",
+  "footprint_tiles": {
+    "w": 3,
+    "h": 3
+  }
+}

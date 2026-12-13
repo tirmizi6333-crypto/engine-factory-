@@ -1,0 +1,78 @@
+{
+  "template": "static_defence",
+  "kind": "building",
+  "class": "static_defence",
+  "status": "wip",
+  "model": {
+    "glb": "res://assets/models/buildings/b_interceptor_v01_wip.glb",
+    "source_pack": "art-source/artist-drop/02_buildings/defense/b_interceptor_v01_wip/",
+    "pipeline_key": "interceptor",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 23.7,
+    "length_m": 25.85,
+    "width_m": 26.1,
+    "team_material": ""
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "base",
+      "turret": "turret",
+      "gun_elevation": "gun_elevation",
+      "radar_spin": "radar_spin"
+    },
+    "sockets": {
+      "muzzle_l": "socket_muzzle_L",
+      "muzzle_r": "socket_muzzle_R"
+    },
+    "muzzle_forward_m": 2.38,
+    "muzzle_height_m": 16.49
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": "deploy",
+      "loop": false,
+      "hold_end": true
+    },
+    "undeploy": {
+      "clip": "undeploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "BUILDINGS",
+    "id": "interceptor"
+  },
+  "sounds": {
+    "fire": "missile",
+    "destroyed": "explosion"
+  },
+  "footprint": {
+    "w_tiles": 3,
+    "h_tiles": 3
+  },
+  "notes": "Interceptor battery (3x3 tiles = 30 m). Meshy SAM turret, plinth scaled to 26.1 m (87% of the footprint), authored at final size (model.scale 1.0). 7,664 tris, 7 bones, 5 clips at 24 fps (no move; static emplacement). GLB 5.67 MB, one baked material (no team_material yet). fire clip: launch at frame 3 (socket_muzzle_L) and frame 9 (socket_muzzle_R); muzzle_* are the rest-pose socket height/forward in metres."
+}

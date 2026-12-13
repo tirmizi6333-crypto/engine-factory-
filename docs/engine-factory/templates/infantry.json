@@ -1,0 +1,72 @@
+{
+  "_template": "infantry",
+  "template": "infantry",
+  "kind": "unit",
+  "class": "infantry",
+  "status": "placeholder",
+  "model": {
+    "glb": "",
+    "source_pack": "",
+    "pipeline_key": "",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 0.0,
+    "length_m": 0.0,
+    "width_m": 0.0,
+    "team_material": ""
+  },
+  "rig": {
+    "type": "skeletal",
+    "bones": {
+      "root": "root",
+      "body": "hips"
+    },
+    "sockets": {
+      "muzzle": "socket_muzzle"
+    },
+    "muzzle_forward_m": 0.0,
+    "muzzle_height_m": 0.0
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": "move",
+      "loop": true,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "undeploy": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "UNITS",
+    "id": ""
+  },
+  "sounds": {
+    "fire": "shot_rifle",
+    "destroyed": "explosion"
+  },
+  "footprint": null,
+  "notes": "Skeletal rig (set rig.type to skeletal). Under 3k tris."
+}

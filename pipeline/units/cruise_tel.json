@@ -1,0 +1,104 @@
+{
+  "unit_key": "cruise_tel",
+  "game_id": "cruiseTel",
+  "title": "Cruise launcher",
+  "model_name": "Cruise Missile Launcher TEL \"410\" (Leo build, game-ready rework by Kai)",
+  "category": "unit",
+  "domain": "vehicle",
+  "unit_class": "wheeled_launcher",
+  "prefix": "u",
+  "manifest_id": "069",
+  "priority": "P1",
+  "version": 1,
+  "status": "wip",
+  "drop_subfolder": "01_units/vehicles",
+  "source": {
+    "type": "build_script",
+    "script": "sources/cruise_tel/build_cruise_tel.py",
+    "env": {},
+    "blend_out": "cruise_tel.blend"
+  },
+  "game_length_m": 14,
+  "game_width_m": 3.4,
+  "length_note": "poleshift cruiseTel is length 14 x width 3.4 (game_data.json UNITS). The GLB stays at real 1 u = 1 m; the factory entry carries model.scale = game length / GLB length so the in-game length is 14 m.",
+  "rig": "CruiseLauncher_Rig",
+  "body_bone": "chassis",
+  "footprint_objects": [
+    "chassis_cab",
+    "tyre_0_L",
+    "tyre_0_R",
+    "tyre_3_L",
+    "tyre_3_R"
+  ],
+  "showcase_actions": [],
+  "drop_objects": [],
+  "drop_collections": [
+    "Stage",
+    "FX"
+  ],
+  "action_map": {},
+  "rest_action": "move",
+  "tri_target": 7600,
+  "tri_budget": 8000,
+  "decimate_min_tris": 120,
+  "keep_full_res": [],
+  "decimate_weights": {
+    "tyre_*": 0.85,
+    "missile_box": 1.2,
+    "chassis_cab": 1.1,
+    "door_*": 1.2,
+    "missile_*": 0.8,
+    "booster_*": 0.8
+  },
+  "smooth_angle_deg": 50,
+  "weighted_normals": true,
+  "material_pbr": {
+    "paint_maroon": {
+      "rough": 0.5,
+      "metal": 0.1
+    },
+    "paint_charcoal": {
+      "rough": 0.6,
+      "metal": 0.35
+    },
+    "tyre_rubber": {
+      "rough": 0.92,
+      "metal": 0
+    },
+    "dark_steel": {
+      "rough": 0.55,
+      "metal": 0.6
+    },
+    "bright_steel": {
+      "rough": 0.3,
+      "metal": 0.95
+    },
+    "glass_tinted": {
+      "rough": 0.04,
+      "metal": 0
+    }
+  },
+  "sprite_class": "truck",
+  "sprite_name": "cruiseTel",
+  "sprite_supersample": 2,
+  "sprite_samples": 8,
+  "sprite_clip_ok": [],
+  "team_materials": [
+    "paint_maroon"
+  ],
+  "deployed_strip": false,
+  "sprite_pivot_forward_m": 0,
+  "sprites": false,
+  "preview_8dir": true,
+  "preview_ortho_m": 15.5,
+  "preview_target_z": 1.9,
+  "pose_sheet": true,
+  "pose_sheet_script": "tools/pose_sheet_tel.py",
+  "glb_checks": {
+    "muzzle_at_plus_z": false,
+    "plus_z_forward_extent": false
+  },
+  "glb_checks_note": "A TEL's launch socket is mid-body and the cab/tail extents are within 2 cm of each other, so the tank-style muzzle-at-+Z and longest-end-forward checks are off; tools/verify_tel.py checks the nose (cab) at +Z and the launch direction instead.",
+  "manifest_note": "Cruise TEL 410, 8x8, 4 missiles; real size {overall_length_m} m long, game scale 14 m via entry model.scale; {tris} tris; bone-parented rig; 3D only",
+  "verify_script": "tools/verify_tel.py"
+}

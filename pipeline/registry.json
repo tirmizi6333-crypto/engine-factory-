@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "models": {
+    "heavy_siege_tank": {
+      "game_id": "heavy",
+      "pack": "u_heavy_v01_wip",
+      "status": "wip",
+      "unit_class": "tracked_vehicle",
+      "config": "units/heavy_siege_tank.json",
+      "paths": {
+        "pack_dir": "artist-drop/u_heavy_v01_wip",
+        "glb": "artist-drop/u_heavy_v01_wip/u_heavy_v01_wip.glb",
+        "blend": "artist-drop/u_heavy_v01_wip/u_heavy_v01_wip.blend",
+        "sprite_strip": "artist-drop/u_heavy_v01_wip/sprites/spr-heavy.png",
+        "team_strip": "artist-drop/u_heavy_v01_wip/sprites/spr-heavy_team.png",
+        "preview": "artist-drop/u_heavy_v01_wip/preview.png",
+        "contact_sheet": "artist-drop/u_heavy_v01_wip/preview_8dir.png",
+        "repo_folder": "art-source/artist-drop/01_units/vehicles/u_heavy_v01_wip"
+      },
+      "tris": 7568,
+      "tris_source": 18686,
+      "tri_budget": 8000,
+      "bones": 31,
+      "bone_names": [
+        "root",
+        "hull",
+        "turret",
+        "gun_elevation",
+        "barrel_recoil",
+        "socket_muzzle",
+        "mast",
+        "spade_L",
+        "foot_L",
+        "spade_R",
+        "foot_R",
+        "wheels_L",
+        "wheels_R",
+        "wheel_L_0",
+        "wheel_L_1",
+        "wheel_L_2",
+        "wheel_L_3",
+        "wheel_L_4",
+        "wheel_L_5",
+        "wheel_L_6",
+        "sprocket_L",
+        "idler_L",
+        "wheel_R_0",
+        "wheel_R_1",
+        "wheel_R_2",
+        "wheel_R_3",
+        "wheel_R_4",
+        "wheel_R_5",
+        "wheel_R_6",
+        "sprocket_R",
+        "idler_R"
+      ],
+      "actions": {
+        "idle": [
+          1,
+          48
+        ],
+        "move": [
+          1,
+          48
+        ],
+        "deploy": [
+          1,
+          72
+        ],
+        "undeploy": [
+          1,
+          48
+        ],
+        "fire": [
+          1,
+          30
+        ],
+        "destroyed": [
+          1,
+          36
+        ]
+      },
+      "dimensions_m": {
+        "length": 10.4,
+        "width": 3.64,
+        "height": 4.107,
+        "footprint_length": 7.285,
+        "footprint_width": 3.64,
+        "game_length": 10.4,
+        "barrel_len": 4.645
+      },
+      "sprite": {
+        "class": "tank",
+        "fw": 160,
+        "fh": 97,
+        "ax": 0.5,
+        "ay": 0.5726,
+        "px_per_m": 11.7919,
+        "scale_vs_game": 0.8822,
+        "pivot_forward_m": 1.3698,
+        "hull_origin_along_facing_m": -1.3698
+      },
+      "glb_bytes": 717148,
+      "glb_sha256_16": "75559275cd07b833",
+      "glb_checks_pass": true,
+      "updated": "2026-12-07T18:03:08+01:00"
+    },
+    "interceptor": {
+      "game_id": "interceptor",
+      "kind": "building",
+      "footprint_tiles": {
+        "w": 3,
+        "h": 3
+      },
+      "pack": "b_interceptor_v01_wip",
+      "status": "wip",
+      "unit_class": "static_defence",
+      "config": "units/interceptor.json",
+      "paths": {
+        "pack_dir": "artist-drop/b_interceptor_v01_wip",
+        "glb": "artist-drop/b_interceptor_v01_wip/b_interceptor_v01_wip.glb",
+        "blend": "artist-drop/b_interceptor_v01_wip/b_interceptor_v01_wip.blend",
+        "pose_sheet": "artist-drop/b_interceptor_v01_wip/preview_poses.png",
+        "textures_dir": "artist-drop/b_interceptor_v01_wip/textures",
+        "preview": "artist-drop/b_interceptor_v01_wip/preview.png",
+        "contact_sheet": "artist-drop/b_interceptor_v01_wip/preview_8dir.png",
+        "repo_folder": "art-source/artist-drop/02_buildings/defense/b_interceptor_v01_wip"
+      },
+      "tris": 7664,
+      "tris_source": 3620828,
+      "tri_budget": 8000,
+      "bones": 7,
+      "bone_names": [
+        "root",
+        "base",
+        "turret",
+        "gun_elevation",
+        "socket_muzzle_L",
+        "socket_muzzle_R",
+        "radar_spin"
+      ],
+      "actions": {
+        "idle": [
+          1,
+          96
+        ],
+        "deploy": [
+          1,
+          36
+        ],
+        "undeploy": [
+          1,
+          30
+        ],
+        "fire": [
+          1,
+          24
+        ],
+        "destroyed": [
+          1,
+          40
+        ]
+      },
+      "dimensions_m": {
+        "length": 25.854,
+        "width": 26.104,
+        "height": 23.699,
+        "footprint_length": 25.854,
+        "footprint_width": 26.104,
+        "game_length": null,
+        "barrel_len": null
+      },
+      "sprites": false,
+      "textures": {
+        "basecolor": [
+          2048,
+          2048
+        ],
+        "metal_rough": [
+          1024,
+          1024
+        ],
+        "normal": [
+          2048,
+          2048
+        ]
+      },
+      "scale_factor_from_source": 197.74946,
+      "parts": {
+        "radar": {
+          "bone": "radar_spin",
+          "tris": 499
+        },
+        "gun": {
+          "bone": "gun_elevation",
+          "tris": 2999
+        },
+        "turret": {
+          "bone": "turret",
+          "tris": 2100
+        },
+        "base": {
+          "bone": "base",
+          "tris": 2066
+        }
+      },
+      "glb_bytes": 5671716,
+      "glb_sha256_16": "15f76759c4ddba91",
+      "glb_checks_pass": true,
+      "updated": "2026-12-13T13:08:35+01:00"
+    },
+    "cruise_tel": {
+      "game_id": "cruiseTel",
+      "kind": "unit",
+      "pack": "u_cruiseTel_v01_wip",
+      "status": "wip",
+      "unit_class": "wheeled_launcher",
+      "config": "units/cruise_tel.json",
+      "paths": {
+        "pack_dir": "artist-drop/u_cruiseTel_v01_wip",
+        "glb": "artist-drop/u_cruiseTel_v01_wip/u_cruiseTel_v01_wip.glb",
+        "blend": "artist-drop/u_cruiseTel_v01_wip/u_cruiseTel_v01_wip.blend",
+        "pose_sheet": "artist-drop/u_cruiseTel_v01_wip/preview_poses.png",
+        "preview": "artist-drop/u_cruiseTel_v01_wip/preview.png",
+        "contact_sheet": "artist-drop/u_cruiseTel_v01_wip/preview_8dir.png",
+        "repo_folder": "art-source/artist-drop/01_units/vehicles/u_cruiseTel_v01_wip"
+      },
+      "tris": 7598,
+      "tris_source": 8784,
+      "tri_budget": 8000,
+      "bones": 41,
+      "bone_names": [
+        "root",
+        "chassis",
+        "launcher_elevation",
+        "door_L",
+        "ctrl_ram_anchor_B_L",
+        "ram_inner_L",
+        "door_R",
+        "ctrl_ram_anchor_B_R",
+        "ram_inner_R",
+        "msl_0",
+        "socket_msl_0",
+        "msl_1",
+        "socket_msl_1",
+        "msl_2",
+        "socket_msl_2",
+        "msl_3",
+        "socket_msl_3",
+        "socket_muzzle",
+        "ctrl_ram_anchor_A_L",
+        "ram_outer_L",
+        "ram_mid_L",
+        "outrigger_L",
+        "ctrl_ram_anchor_A_R",
+        "ram_outer_R",
+        "ram_mid_R",
+        "outrigger_R",
+        "knuckle_L_0",
+        "wheel_L_0",
+        "knuckle_R_0",
+        "wheel_R_0",
+        "knuckle_L_1",
+        "wheel_L_1",
+        "knuckle_R_1",
+        "wheel_R_1",
+        "wheel_L_2",
+        "wheel_R_2",
+        "wheel_L_3",
+        "wheel_R_3",
+        "wheels_L",
+        "wheels_R",
+        "ctrl_steer"
+      ],
+      "actions": {
+        "idle": [
+          1,
+          48
+        ],
+        "move": [
+          1,
+          36
+        ],
+        "deploy": [
+          1,
+          96
+        ],
+        "undeploy": [
+          1,
+          72
+        ],
+        "fire": [
+          1,
+          30
+        ],
+        "destroyed": [
+          1,
+          48
+        ]
+      },
+      "dimensions_m": {
+        "length": 12.33,
+        "width": 4.12,
+        "height": 3.4,
+        "footprint_length": 12.33,
+        "footprint_width": 4.12,
+        "game_length": 14,
+        "barrel_len": null
+      },
+      "sprites": false,
+      "glb_bytes": 538452,
+      "glb_sha256_16": "91bb7db3ed35e275",
+      "glb_checks_pass": true,
+      "updated": "2026-12-13T16:35:53+01:00"
+    }
+  }
+}

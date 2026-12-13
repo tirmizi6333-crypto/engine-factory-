@@ -1,0 +1,74 @@
+{
+  "_template": "building",
+  "template": "building",
+  "kind": "building",
+  "class": "building",
+  "status": "placeholder",
+  "model": {
+    "glb": "",
+    "source_pack": "",
+    "pipeline_key": "",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 0.0,
+    "length_m": 0.0,
+    "width_m": 0.0,
+    "team_material": ""
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "base",
+      "door": "door"
+    },
+    "sockets": {},
+    "muzzle_forward_m": 0.0,
+    "muzzle_height_m": 0.0
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "undeploy": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "BUILDINGS",
+    "id": ""
+  },
+  "sounds": {
+    "place": "place",
+    "destroyed": "explosion"
+  },
+  "footprint": {
+    "w_tiles": 0,
+    "h_tiles": 0
+  },
+  "notes": "Static structure. Footprint in tiles must match game_data.json w/h."
+}

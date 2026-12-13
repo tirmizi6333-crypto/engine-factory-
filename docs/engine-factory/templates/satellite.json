@@ -1,0 +1,75 @@
+{
+  "_template": "satellite",
+  "template": "satellite",
+  "kind": "unit",
+  "class": "satellite",
+  "status": "placeholder",
+  "model": {
+    "glb": "",
+    "source_pack": "",
+    "pipeline_key": "",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 0.0,
+    "length_m": 0.0,
+    "width_m": 0.0,
+    "team_material": ""
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "body",
+      "panel_l": "panel_L",
+      "panel_r": "panel_R",
+      "dish": "dish"
+    },
+    "sockets": {
+      "muzzle": "socket_beam"
+    },
+    "muzzle_forward_m": 0.0,
+    "muzzle_height_m": 0.0
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": "deploy",
+      "loop": false,
+      "hold_end": true
+    },
+    "undeploy": {
+      "clip": "undeploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "UNITS",
+    "id": ""
+  },
+  "sounds": {
+    "deploy": "power",
+    "fire": "missile"
+  },
+  "footprint": null,
+  "notes": "Orbital / off-map unit; may only appear in powers, not on the map."
+}

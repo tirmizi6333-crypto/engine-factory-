@@ -1,0 +1,77 @@
+{
+  "_template": "tracked_vehicle",
+  "template": "tracked_vehicle",
+  "kind": "unit",
+  "class": "tracked_vehicle",
+  "status": "placeholder",
+  "model": {
+    "glb": "",
+    "source_pack": "",
+    "pipeline_key": "",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 0.0,
+    "length_m": 0.0,
+    "width_m": 0.0,
+    "team_material": ""
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "hull",
+      "turret": "turret",
+      "gun_elevation": "gun_elevation",
+      "barrel_recoil": "barrel_recoil",
+      "wheels_l": "wheels_L",
+      "wheels_r": "wheels_R"
+    },
+    "sockets": {
+      "muzzle": "socket_muzzle"
+    },
+    "muzzle_forward_m": 0.0,
+    "muzzle_height_m": 0.0
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": "move",
+      "loop": true,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": "deploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "undeploy": {
+      "clip": "undeploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "UNITS",
+    "id": ""
+  },
+  "sounds": {
+    "fire": "cannon_tank",
+    "destroyed": "explosion"
+  },
+  "footprint": null,
+  "notes": "Tracked tank base rig. Rigid parts parented to bones."
+}

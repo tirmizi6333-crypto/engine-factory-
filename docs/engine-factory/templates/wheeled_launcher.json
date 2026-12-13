@@ -1,0 +1,78 @@
+{
+  "_template": "wheeled_launcher",
+  "template": "wheeled_launcher",
+  "kind": "unit",
+  "class": "wheeled_launcher",
+  "status": "placeholder",
+  "model": {
+    "glb": "",
+    "source_pack": "",
+    "pipeline_key": "",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 0.0,
+    "length_m": 0.0,
+    "width_m": 0.0,
+    "team_material": ""
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "chassis",
+      "launcher_elevation": "launcher_elevation",
+      "outrigger_l": "outrigger_L",
+      "outrigger_r": "outrigger_R",
+      "wheels_l": "wheels_L",
+      "wheels_r": "wheels_R"
+    },
+    "sockets": {
+      "muzzle": "socket_msl_0"
+    },
+    "muzzle_forward_m": 0.0,
+    "muzzle_height_m": 0.0
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": "move",
+      "loop": true,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": "deploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "undeploy": {
+      "clip": "undeploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "UNITS",
+    "id": ""
+  },
+  "sounds": {
+    "deploy": "place",
+    "fire": "missile",
+    "destroyed": "explosion"
+  },
+  "footprint": null,
+  "notes": "Wheeled TEL / launcher. mustDeploy units: deploy before fire."
+}

@@ -1,0 +1,79 @@
+{
+  "unit_key": "heavy_siege_tank",
+  "game_id": "heavy",
+  "title": "Heavy armor",
+  "model_name": "Siege Tank \"436\" (Leo build, shortened gun)",
+  "category": "unit",
+  "domain": "vehicle",
+  "unit_class": "tracked_vehicle",
+  "prefix": "u",
+  "manifest_id": "006",
+  "priority": "P0",
+  "version": 1,
+  "status": "wip",
+  "drop_subfolder": "01_units/vehicles",
+  "source": {
+    "type": "build_script",
+    "script": "sources/siege_tank_heavy/build_siege_tank.py",
+    "env": {
+      "NO_BARREL_LEN": "{barrel_len_m}"
+    },
+    "blend_out": "siege_tank.blend"
+  },
+  "barrel_len_m": 4.645,
+  "game_length_m": 10.4,
+  "game_width_m": 3.8,
+  "length_note": "poleshift `heavy` is 10.4 x 3.8 m. Hull kept at real scale (~7.2 m); only the gun barrel was shortened (Leo 7.0 m -> barrel_len_m) so overall travel length = 10.4 m.",
+  "rig": "SiegeTank_Rig",
+  "body_bone": "hull",
+  "footprint_objects": [
+    "hull",
+    "track_L",
+    "track_R"
+  ],
+  "showcase_actions": [
+    "showcase"
+  ],
+  "drop_objects": [
+    "muzzle_flash",
+    "decal_flag_L",
+    "decal_flag_R"
+  ],
+  "drop_collections": [
+    "Stage"
+  ],
+  "action_map": {
+    "travel_drive": "move"
+  },
+  "tri_target": 7600,
+  "tri_budget": 8000,
+  "decimate_min_tris": 120,
+  "keep_full_res": [],
+  "sprite_class": "tank",
+  "sprite_name": "heavy",
+  "sprite_supersample": 2,
+  "sprite_samples": 8,
+  "sprite_clip_ok": [
+    "antenna_L",
+    "antenna_R"
+  ],
+  "team_materials": [
+    "paint_crimson"
+  ],
+  "deployed_strip": false,
+  "drop_note": "decal_flag_L/R (a real national flag) removed: the artist-drop guide forbids real flags; team identity comes from the team-colour mask.",
+  "decimate_weights": {
+    "decal_number_*": 0.3,
+    "decal_emblem_*": 0.6,
+    "wheel_*": 0.6,
+    "sprocket_*": 0.7,
+    "idler_*": 0.7,
+    "hull": 1.3,
+    "turret": 1.3,
+    "muzzle_brake": 1.2,
+    "gun_barrel": 1.2
+  },
+  "sprite_pivot_forward_m": "length_centre",
+  "sprites": false,
+  "preview_8dir": true
+}

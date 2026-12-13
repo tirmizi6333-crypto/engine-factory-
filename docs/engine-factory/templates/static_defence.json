@@ -1,0 +1,79 @@
+{
+  "_template": "static_defence",
+  "template": "static_defence",
+  "kind": "building",
+  "class": "static_defence",
+  "status": "placeholder",
+  "model": {
+    "glb": "",
+    "source_pack": "",
+    "pipeline_key": "",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 0.0,
+    "length_m": 0.0,
+    "width_m": 0.0,
+    "team_material": ""
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "base",
+      "turret": "turret",
+      "gun_elevation": "gun_elevation",
+      "radar_spin": "radar_spin"
+    },
+    "sockets": {
+      "muzzle_l": "socket_muzzle_L",
+      "muzzle_r": "socket_muzzle_R"
+    },
+    "muzzle_forward_m": 0.0,
+    "muzzle_height_m": 0.0
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": "deploy",
+      "loop": false,
+      "hold_end": true
+    },
+    "undeploy": {
+      "clip": "undeploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "BUILDINGS",
+    "id": ""
+  },
+  "sounds": {
+    "fire": "missile",
+    "destroyed": "explosion"
+  },
+  "footprint": {
+    "w_tiles": 0,
+    "h_tiles": 0
+  },
+  "notes": "Defence building with a rotating head (turret, AA, interceptor battery)."
+}

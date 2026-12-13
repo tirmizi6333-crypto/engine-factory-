@@ -1,0 +1,81 @@
+{
+  "template": "wheeled_launcher",
+  "kind": "unit",
+  "class": "wheeled_launcher",
+  "status": "wip",
+  "model": {
+    "glb": "res://assets/models/units/u_cruiseTel_v01_wip.glb",
+    "source_pack": "art-source/artist-drop/01_units/vehicles/u_cruiseTel_v01_wip/",
+    "pipeline_key": "cruise_tel",
+    "scale": 1.135,
+    "yaw_offset_deg": 0,
+    "height_m": 3.4,
+    "length_m": 12.33,
+    "width_m": 4.12,
+    "team_material": "paint_maroon"
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "chassis",
+      "launcher_elevation": "launcher_elevation",
+      "outrigger_l": "outrigger_L",
+      "outrigger_r": "outrigger_R",
+      "wheels_l": "wheels_L",
+      "wheels_r": "wheels_R"
+    },
+    "sockets": {
+      "msl_0": "socket_msl_0",
+      "msl_1": "socket_msl_1",
+      "msl_2": "socket_msl_2",
+      "msl_3": "socket_msl_3",
+      "muzzle": "socket_muzzle"
+    },
+    "muzzle_forward_m": -5.9,
+    "muzzle_height_m": 9.67
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": "move",
+      "loop": true,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": "deploy",
+      "loop": false,
+      "hold_end": true
+    },
+    "undeploy": {
+      "clip": "undeploy",
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "UNITS",
+    "id": "cruiseTel"
+  },
+  "sounds": {
+    "deploy": "place",
+    "fire": "missile",
+    "destroyed": "explosion"
+  },
+  "footprint": null,
+  "notes": "Cruise launcher TEL 410 (8x8, 4 missiles). GLB is real size 12.33 m; model.scale 1.135 gives the game length of 14 m (game_data.json). muzzle_forward_m / muzzle_height_m are for the DEPLOYED pose in GLB metres (box erect, 5.9 m behind the origin, 9.67 m up); stowed muzzle is z 2.38, y 2.41. Launch direction = +Y of socket_muzzle / socket_msl_0..3 (up when deployed). Fire does not move any missile: spawn the projectile at the socket. deploy holds its last frame; destroyed starts from the travel pose. Sound names are placeholders for AudioBus."
+}

@@ -1,0 +1,769 @@
+{
+  "schema_version": 1,
+  "_comment": "Engine factory catalogue. One entry per game def_id under units/buildings; each names a class template whose defaults it overrides (nested objects merged one level deep). Stats are a reference into game_data.json. See docs/engine-factory/DESIGN.md. Fed by art-source/pipeline/registry.json.",
+  "templates": {
+    "tracked_vehicle": {
+      "template": "tracked_vehicle",
+      "kind": "unit",
+      "class": "tracked_vehicle",
+      "status": "placeholder",
+      "model": {
+        "glb": "",
+        "source_pack": "",
+        "pipeline_key": "",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 0.0,
+        "length_m": 0.0,
+        "width_m": 0.0,
+        "team_material": ""
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "hull",
+          "turret": "turret",
+          "gun_elevation": "gun_elevation",
+          "barrel_recoil": "barrel_recoil",
+          "wheels_l": "wheels_L",
+          "wheels_r": "wheels_R"
+        },
+        "sockets": {
+          "muzzle": "socket_muzzle"
+        },
+        "muzzle_forward_m": 0.0,
+        "muzzle_height_m": 0.0
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": "move",
+          "loop": true,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": "deploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "undeploy": {
+          "clip": "undeploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "UNITS",
+        "id": ""
+      },
+      "sounds": {
+        "fire": "cannon_tank",
+        "destroyed": "explosion"
+      },
+      "footprint": null,
+      "notes": "Tracked tank base rig. Rigid parts parented to bones."
+    },
+    "wheeled_launcher": {
+      "template": "wheeled_launcher",
+      "kind": "unit",
+      "class": "wheeled_launcher",
+      "status": "placeholder",
+      "model": {
+        "glb": "",
+        "source_pack": "",
+        "pipeline_key": "",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 0.0,
+        "length_m": 0.0,
+        "width_m": 0.0,
+        "team_material": ""
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "chassis",
+          "launcher_elevation": "launcher_elevation",
+          "outrigger_l": "outrigger_L",
+          "outrigger_r": "outrigger_R",
+          "wheels_l": "wheels_L",
+          "wheels_r": "wheels_R"
+        },
+        "sockets": {
+          "muzzle": "socket_msl_0"
+        },
+        "muzzle_forward_m": 0.0,
+        "muzzle_height_m": 0.0
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": "move",
+          "loop": true,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": "deploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "undeploy": {
+          "clip": "undeploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "UNITS",
+        "id": ""
+      },
+      "sounds": {
+        "deploy": "place",
+        "fire": "missile",
+        "destroyed": "explosion"
+      },
+      "footprint": null,
+      "notes": "Wheeled TEL / launcher. mustDeploy units: deploy before fire."
+    },
+    "aircraft": {
+      "template": "aircraft",
+      "kind": "unit",
+      "class": "aircraft",
+      "status": "placeholder",
+      "model": {
+        "glb": "",
+        "source_pack": "",
+        "pipeline_key": "",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 0.0,
+        "length_m": 0.0,
+        "width_m": 0.0,
+        "team_material": ""
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "body",
+          "rotor_main": "rotor_main",
+          "gear_l": "gear_L",
+          "gear_r": "gear_R"
+        },
+        "sockets": {
+          "muzzle": "socket_msl_0"
+        },
+        "muzzle_forward_m": 0.0,
+        "muzzle_height_m": 0.0
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": "move",
+          "loop": true,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "undeploy": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "UNITS",
+        "id": ""
+      },
+      "sounds": {
+        "fire": "missile",
+        "destroyed": "explosion"
+      },
+      "footprint": null,
+      "notes": "Air unit. Flying height is the engine's; model origin stays ground centre."
+    },
+    "satellite": {
+      "template": "satellite",
+      "kind": "unit",
+      "class": "satellite",
+      "status": "placeholder",
+      "model": {
+        "glb": "",
+        "source_pack": "",
+        "pipeline_key": "",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 0.0,
+        "length_m": 0.0,
+        "width_m": 0.0,
+        "team_material": ""
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "body",
+          "panel_l": "panel_L",
+          "panel_r": "panel_R",
+          "dish": "dish"
+        },
+        "sockets": {
+          "muzzle": "socket_beam"
+        },
+        "muzzle_forward_m": 0.0,
+        "muzzle_height_m": 0.0
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": "deploy",
+          "loop": false,
+          "hold_end": true
+        },
+        "undeploy": {
+          "clip": "undeploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "UNITS",
+        "id": ""
+      },
+      "sounds": {
+        "deploy": "power",
+        "fire": "missile"
+      },
+      "footprint": null,
+      "notes": "Orbital / off-map unit; may only appear in powers, not on the map."
+    },
+    "building": {
+      "template": "building",
+      "kind": "building",
+      "class": "building",
+      "status": "placeholder",
+      "model": {
+        "glb": "",
+        "source_pack": "",
+        "pipeline_key": "",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 0.0,
+        "length_m": 0.0,
+        "width_m": 0.0,
+        "team_material": ""
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "base",
+          "door": "door"
+        },
+        "sockets": {},
+        "muzzle_forward_m": 0.0,
+        "muzzle_height_m": 0.0
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "undeploy": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "BUILDINGS",
+        "id": ""
+      },
+      "sounds": {
+        "place": "place",
+        "destroyed": "explosion"
+      },
+      "footprint": {
+        "w_tiles": 0,
+        "h_tiles": 0
+      },
+      "notes": "Static structure. Footprint in tiles must match game_data.json w/h."
+    },
+    "static_defence": {
+      "template": "static_defence",
+      "kind": "building",
+      "class": "static_defence",
+      "status": "placeholder",
+      "model": {
+        "glb": "",
+        "source_pack": "",
+        "pipeline_key": "",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 0.0,
+        "length_m": 0.0,
+        "width_m": 0.0,
+        "team_material": ""
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "base",
+          "turret": "turret",
+          "gun_elevation": "gun_elevation",
+          "radar_spin": "radar_spin"
+        },
+        "sockets": {
+          "muzzle_l": "socket_muzzle_L",
+          "muzzle_r": "socket_muzzle_R"
+        },
+        "muzzle_forward_m": 0.0,
+        "muzzle_height_m": 0.0
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": "deploy",
+          "loop": false,
+          "hold_end": true
+        },
+        "undeploy": {
+          "clip": "undeploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "BUILDINGS",
+        "id": ""
+      },
+      "sounds": {
+        "fire": "missile",
+        "destroyed": "explosion"
+      },
+      "footprint": {
+        "w_tiles": 0,
+        "h_tiles": 0
+      },
+      "notes": "Defence building with a rotating head (turret, AA, interceptor battery)."
+    },
+    "infantry": {
+      "template": "infantry",
+      "kind": "unit",
+      "class": "infantry",
+      "status": "placeholder",
+      "model": {
+        "glb": "",
+        "source_pack": "",
+        "pipeline_key": "",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 0.0,
+        "length_m": 0.0,
+        "width_m": 0.0,
+        "team_material": ""
+      },
+      "rig": {
+        "type": "skeletal",
+        "bones": {
+          "root": "root",
+          "body": "hips"
+        },
+        "sockets": {
+          "muzzle": "socket_muzzle"
+        },
+        "muzzle_forward_m": 0.0,
+        "muzzle_height_m": 0.0
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": "move",
+          "loop": true,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "undeploy": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "UNITS",
+        "id": ""
+      },
+      "sounds": {
+        "fire": "shot_rifle",
+        "destroyed": "explosion"
+      },
+      "footprint": null,
+      "notes": "Skeletal rig (set rig.type to skeletal). Under 3k tris."
+    }
+  },
+  "units": {
+    "heavy": {
+      "template": "tracked_vehicle",
+      "kind": "unit",
+      "class": "tracked_vehicle",
+      "status": "wip",
+      "model": {
+        "glb": "res://assets/models/units/u_heavy_v01_wip.glb",
+        "source_pack": "art-source/artist-drop/01_units/vehicles/u_heavy_v01_wip/",
+        "pipeline_key": "heavy_siege_tank",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 4.11,
+        "length_m": 10.4,
+        "width_m": 3.64,
+        "team_material": "paint_crimson"
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "hull",
+          "turret": "turret",
+          "gun_elevation": "gun_elevation",
+          "barrel_recoil": "barrel_recoil",
+          "wheels_l": "wheels_L",
+          "wheels_r": "wheels_R"
+        },
+        "sockets": {
+          "muzzle": "socket_muzzle"
+        },
+        "muzzle_forward_m": 6.56,
+        "muzzle_height_m": 1.97
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": "move",
+          "loop": true,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": "deploy",
+          "loop": false,
+          "hold_end": true
+        },
+        "undeploy": {
+          "clip": "undeploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "UNITS",
+        "id": "heavy"
+      },
+      "sounds": {
+        "fire": "cannon_tank",
+        "destroyed": "explosion"
+      },
+      "footprint": null,
+      "notes": "Heavy armor, 10.4 m overall (gun shortened, hull ~7.3 m). 7,568 tris, 31 bones, 6 clips at 24 fps. Same values as godot/resources/unit_models.json on PR #5. Sound names are placeholders for AudioBus."
+    },
+    "cruiseTel": {
+      "template": "wheeled_launcher",
+      "kind": "unit",
+      "class": "wheeled_launcher",
+      "status": "wip",
+      "model": {
+        "glb": "res://assets/models/units/u_cruiseTel_v01_wip.glb",
+        "source_pack": "art-source/artist-drop/01_units/vehicles/u_cruiseTel_v01_wip/",
+        "pipeline_key": "cruise_tel",
+        "scale": 1.135,
+        "yaw_offset_deg": 0,
+        "height_m": 3.4,
+        "length_m": 12.33,
+        "width_m": 4.12,
+        "team_material": "paint_maroon"
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "chassis",
+          "launcher_elevation": "launcher_elevation",
+          "outrigger_l": "outrigger_L",
+          "outrigger_r": "outrigger_R",
+          "wheels_l": "wheels_L",
+          "wheels_r": "wheels_R"
+        },
+        "sockets": {
+          "msl_0": "socket_msl_0",
+          "msl_1": "socket_msl_1",
+          "msl_2": "socket_msl_2",
+          "msl_3": "socket_msl_3",
+          "muzzle": "socket_muzzle"
+        },
+        "muzzle_forward_m": -5.9,
+        "muzzle_height_m": 9.67
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": "move",
+          "loop": true,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": "deploy",
+          "loop": false,
+          "hold_end": true
+        },
+        "undeploy": {
+          "clip": "undeploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "UNITS",
+        "id": "cruiseTel"
+      },
+      "sounds": {
+        "deploy": "place",
+        "fire": "missile",
+        "destroyed": "explosion"
+      },
+      "footprint": null,
+      "notes": "Cruise launcher TEL 410 (8x8, 4 missiles). GLB is real size 12.33 m; model.scale 1.135 gives the game length of 14 m (game_data.json). muzzle_forward_m / muzzle_height_m are for the DEPLOYED pose in GLB metres (box erect, 5.9 m behind the origin, 9.67 m up); stowed muzzle is z 2.38, y 2.41. Launch direction = +Y of socket_muzzle / socket_msl_0..3 (up when deployed). Fire does not move any missile: spawn the projectile at the socket. deploy holds its last frame; destroyed starts from the travel pose. Sound names are placeholders for AudioBus."
+    }
+  },
+  "buildings": {
+    "interceptor": {
+      "template": "static_defence",
+      "kind": "building",
+      "class": "static_defence",
+      "status": "wip",
+      "model": {
+        "glb": "res://assets/models/buildings/b_interceptor_v01_wip.glb",
+        "source_pack": "art-source/artist-drop/02_buildings/defense/b_interceptor_v01_wip/",
+        "pipeline_key": "interceptor",
+        "scale": 1.0,
+        "yaw_offset_deg": 0.0,
+        "height_m": 23.7,
+        "length_m": 25.85,
+        "width_m": 26.1,
+        "team_material": ""
+      },
+      "rig": {
+        "type": "rigid_bones",
+        "bones": {
+          "root": "root",
+          "body": "base",
+          "turret": "turret",
+          "gun_elevation": "gun_elevation",
+          "radar_spin": "radar_spin"
+        },
+        "sockets": {
+          "muzzle_l": "socket_muzzle_L",
+          "muzzle_r": "socket_muzzle_R"
+        },
+        "muzzle_forward_m": 2.38,
+        "muzzle_height_m": 16.49
+      },
+      "actions": {
+        "idle": {
+          "clip": "idle",
+          "loop": true,
+          "hold_end": false
+        },
+        "move": {
+          "clip": null,
+          "loop": false,
+          "hold_end": false
+        },
+        "deploy": {
+          "clip": "deploy",
+          "loop": false,
+          "hold_end": true
+        },
+        "undeploy": {
+          "clip": "undeploy",
+          "loop": false,
+          "hold_end": false
+        },
+        "fire": {
+          "clip": "fire",
+          "loop": false,
+          "hold_end": false
+        },
+        "destroyed": {
+          "clip": "destroyed",
+          "loop": false,
+          "hold_end": true
+        }
+      },
+      "stats": {
+        "table": "BUILDINGS",
+        "id": "interceptor"
+      },
+      "sounds": {
+        "fire": "missile",
+        "destroyed": "explosion"
+      },
+      "footprint": {
+        "w_tiles": 3,
+        "h_tiles": 3
+      },
+      "notes": "Interceptor battery (3x3 tiles = 30 m). Meshy SAM turret, plinth scaled to 26.1 m (87% of the footprint), authored at final size (model.scale 1.0). 7,664 tris, 7 bones, 5 clips at 24 fps (no move; static emplacement). GLB 5.67 MB, one baked material (no team_material yet). fire clip: launch at frame 3 (socket_muzzle_L) and frame 9 (socket_muzzle_R); muzzle_* are the rest-pose socket height/forward in metres."
+    }
+  },
+  "pending": {}
+}

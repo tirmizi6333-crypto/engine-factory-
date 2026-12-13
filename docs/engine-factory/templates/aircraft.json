@@ -1,0 +1,75 @@
+{
+  "_template": "aircraft",
+  "template": "aircraft",
+  "kind": "unit",
+  "class": "aircraft",
+  "status": "placeholder",
+  "model": {
+    "glb": "",
+    "source_pack": "",
+    "pipeline_key": "",
+    "scale": 1.0,
+    "yaw_offset_deg": 0.0,
+    "height_m": 0.0,
+    "length_m": 0.0,
+    "width_m": 0.0,
+    "team_material": ""
+  },
+  "rig": {
+    "type": "rigid_bones",
+    "bones": {
+      "root": "root",
+      "body": "body",
+      "rotor_main": "rotor_main",
+      "gear_l": "gear_L",
+      "gear_r": "gear_R"
+    },
+    "sockets": {
+      "muzzle": "socket_msl_0"
+    },
+    "muzzle_forward_m": 0.0,
+    "muzzle_height_m": 0.0
+  },
+  "actions": {
+    "idle": {
+      "clip": "idle",
+      "loop": true,
+      "hold_end": false
+    },
+    "move": {
+      "clip": "move",
+      "loop": true,
+      "hold_end": false
+    },
+    "deploy": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "undeploy": {
+      "clip": null,
+      "loop": false,
+      "hold_end": false
+    },
+    "fire": {
+      "clip": "fire",
+      "loop": false,
+      "hold_end": false
+    },
+    "destroyed": {
+      "clip": "destroyed",
+      "loop": false,
+      "hold_end": true
+    }
+  },
+  "stats": {
+    "table": "UNITS",
+    "id": ""
+  },
+  "sounds": {
+    "fire": "missile",
+    "destroyed": "explosion"
+  },
+  "footprint": null,
+  "notes": "Air unit. Flying height is the engine's; model origin stays ground centre."
+}

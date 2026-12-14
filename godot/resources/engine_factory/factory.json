@@ -3087,7 +3087,7 @@
         "glb": "res://assets/models/buildings/b_ruMoscowAIDataCenterV2_v01_wip.glb",
         "source_pack": "art-source/artist-drop/02_buildings/structures/b_ruMoscowAIDataCenterV2_v01_wip/",
         "pipeline_key": "ru_moscow_ai_data_center_v2",
-        "scale": 1.9,
+        "scale": 1.2,
         "yaw_offset_deg": 0.0,
         "height_m": 21.26,
         "length_m": 28.95,
@@ -3148,7 +3148,7 @@
         "w_tiles": 7,
         "h_tiles": 6
       },
-      "notes": " source model b_ruMoscowAIDataCenterV2_v01_wip",
+      "notes": " source model b_ruMoscowAIDataCenterV2_v01_wip | scale 1.2: was 1.9 (40 m tall tower); now 25 m tall, 36 m wide",
       "faction": "russia"
     },
     "datacenter@usa": {

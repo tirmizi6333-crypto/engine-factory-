@@ -1,0 +1,89 @@
+{
+  "priority": "P2",
+  "version": 1,
+  "status": "wip",
+  "ingest_script": "glb_ingest_ext.py",
+  "showcase_actions": [],
+  "drop_objects": [],
+  "drop_collections": [],
+  "action_map": {},
+  "rest_action": null,
+  "keep_textures": true,
+  "skip_reduce": true,
+  "sprite_supersample": 2,
+  "sprite_samples": 8,
+  "sprite_clip_ok": [],
+  "team_materials": [],
+  "deployed_strip": false,
+  "sprite_pivot_forward_m": 0.0,
+  "sprites": false,
+  "preview_8dir": true,
+  "pose_sheet": true,
+  "pose_sheet_script": "/home/user/efwork/pipeline/tools/pose_sheet_actions.py",
+  "glb_checks": {
+    "plus_z_forward_extent": false,
+    "length_along_z": false
+  },
+  "unit_key": "usa_swarm_pit",
+  "game_id": "usaSwarmPit",
+  "title": "USA swarmPit",
+  "model_name": "Meshy USA_b_swarmPit_14297tris",
+  "category": "building",
+  "domain": "building",
+  "prefix": "b",
+  "unit_class": "building",
+  "rig_mode": "prop",
+  "drop_subfolder": "02_buildings/structures",
+  "rig": "usaSwarmPit_Rig",
+  "body_bone": "base",
+  "footprint_objects": [
+    "base"
+  ],
+  "skip_actions": [
+    "idle",
+    "move",
+    "deploy",
+    "undeploy",
+    "fire"
+  ],
+  "tri_target": 7600,
+  "tri_budget": 8000,
+  "sprite_class": "bldg_turret",
+  "sprite_name": "usaSwarmPit",
+  "sprite_rotate": "rig",
+  "sprite_scale": "fit",
+  "game_footprint_tiles": 2,
+  "footprint_tiles": {
+    "w": 2,
+    "h": 2
+  },
+  "preview_ortho_m": null,
+  "preview_target_z": null,
+  "honesty_note": "Static prop: no moving parts are separated. Only a destroyed clip (sinks and tilts).",
+  "manifest_note": "Meshy USA_b_swarmPit_14297tris; {tris} tris; engine factory batch 3",
+  "source": {
+    "type": "glb",
+    "path": "/mnt/project-files/new-order/models/usa-batch2/USA_b_swarmPit_14297tris.glb",
+    "real_size": {
+      "mode": "footprint_m",
+      "value_m": 30
+    },
+    "forward_axis": "-Y",
+    "origin": "base_bbox_centre",
+    "origin_band_m": [
+      0.0,
+      0.6
+    ],
+    "predecimate_tris": 140000,
+    "pivots": {},
+    "bake": {
+      "size": 2048,
+      "mr_size": 1024,
+      "normal_size": 2048,
+      "extrusion": 0.15,
+      "max_ray": 0.0,
+      "margin": 6
+    },
+    "crumb_frac": 0.0
+  }
+}

@@ -980,7 +980,7 @@
         "glb": "res://assets/models/units/u_usaAwacs_v01_wip.glb",
         "source_pack": "art-source/artist-drop/01_units/aircraft/u_usaAwacs_v01_wip/",
         "pipeline_key": "usa_awacs",
-        "scale": 1.0,
+        "scale": 0.55,
         "yaw_offset_deg": 0.0,
         "height_m": 6.6,
         "length_m": 31.99,
@@ -1038,7 +1038,7 @@
         "destroyed": "explosion"
       },
       "footprint": null,
-      "notes": " source model u_usaAwacs_v01_wip",
+      "notes": " source model u_usaAwacs_v01_wip | scale 0.55: 32 m long vs game hitbox 16 m; now 17.6 m, Hawkeye-class",
       "faction": "usa"
     },
     "engineer@russia": {
@@ -1407,7 +1407,7 @@
         "glb": "res://assets/models/units/u_usaGhostJet_v01_wip.glb",
         "source_pack": "art-source/artist-drop/01_units/aircraft/u_usaGhostJet_v01_wip/",
         "pipeline_key": "usa_ghost_jet",
-        "scale": 1.0,
+        "scale": 0.8,
         "yaw_offset_deg": 0.0,
         "height_m": 2.02,
         "length_m": 19.0,
@@ -1465,7 +1465,7 @@
         "destroyed": "explosion"
       },
       "footprint": null,
-      "notes": " source model u_usaGhostJet_v01_wip",
+      "notes": " source model u_usaGhostJet_v01_wip | scale 0.8: 19 m vs hitbox 15 m; now 15.2 m, F-35 size",
       "faction": "usa"
     },
     "heavy@usa": {
@@ -1765,7 +1765,7 @@
         "glb": "res://assets/models/units/u_usaLoiter_v01_wip.glb",
         "source_pack": "art-source/artist-drop/01_units/aircraft/u_usaLoiter_v01_wip/",
         "pipeline_key": "usa_loiter",
-        "scale": 1.0,
+        "scale": 0.65,
         "yaw_offset_deg": 0.0,
         "height_m": 0.5,
         "length_m": 2.45,
@@ -1823,7 +1823,7 @@
         "destroyed": "explosion"
       },
       "footprint": null,
-      "notes": " source model u_usaLoiter_v01_wip",
+      "notes": " source model u_usaLoiter_v01_wip | scale 0.65: 2.5x3.5 m vs hitbox 1.6 m; now 1.6x2.3 m",
       "faction": "usa"
     },
     "mcv@russia": {
@@ -2134,7 +2134,7 @@
         "glb": "res://assets/models/units/u_usaOreTrain_v01_wip.glb",
         "source_pack": "art-source/artist-drop/01_units/vehicles/u_usaOreTrain_v01_wip/",
         "pipeline_key": "usa_ore_train",
-        "scale": 1.0,
+        "scale": 0.73,
         "yaw_offset_deg": 0.0,
         "height_m": 6.22,
         "length_m": 30.02,
@@ -2201,7 +2201,7 @@
         "destroyed": "explosion"
       },
       "footprint": null,
-      "notes": " source model u_usaOreTrain_v01_wip",
+      "notes": " source model u_usaOreTrain_v01_wip | scale 0.73: 30 m vs hitbox 22 m; now 21.9 m",
       "faction": "usa"
     },
     "recon@usa": {
@@ -2213,7 +2213,7 @@
         "glb": "res://assets/models/units/u_usaRecon_v01_wip.glb",
         "source_pack": "art-source/artist-drop/01_units/aircraft/u_usaRecon_v01_wip/",
         "pipeline_key": "usa_recon",
-        "scale": 1.0,
+        "scale": 0.5,
         "yaw_offset_deg": 0.0,
         "height_m": 1.63,
         "length_m": 7.73,
@@ -2271,7 +2271,7 @@
         "destroyed": "explosion"
       },
       "footprint": null,
-      "notes": " source model u_usaRecon_v01_wip",
+      "notes": " source model u_usaRecon_v01_wip | scale 0.5: 7.7x9 m vs hitbox 2.6x4.2 m; now 3.9x4.5 m",
       "faction": "usa"
     },
     "rifle@usa": {
@@ -3525,7 +3525,7 @@
         "glb": "res://assets/models/buildings/b_radarPost_v01_wip.glb",
         "source_pack": "art-source/artist-drop/02_buildings/defense/b_radarPost_v01_wip/",
         "pipeline_key": "radar_post",
-        "scale": 2.0,
+        "scale": 1.0,
         "yaw_offset_deg": 0.0,
         "height_m": 18.0,
         "length_m": 7.97,
@@ -3588,7 +3588,7 @@
         "w_tiles": 3,
         "h_tiles": 3
       },
-      "notes": " source model b_radarPost_v01_wip",
+      "notes": " source model b_radarPost_v01_wip | scale 1.0: radar post was doubled to 36 m tall; real size 18 m",
       "faction": "russia"
     },
     "interceptor@usa": {
@@ -4914,7 +4914,7 @@
         "glb": "res://assets/models/buildings/b_usaGuardBunkerWithSilverConcertina_v01_wip.glb",
         "source_pack": "art-source/artist-drop/02_buildings/structures/b_usaGuardBunkerWithSilverConcertina_v01_wip/",
         "pipeline_key": "usa_guard_bunker_with_silver_concertina_wire",
-        "scale": 1.9,
+        "scale": 1.0,
         "yaw_offset_deg": 0.0,
         "height_m": 3.75,
         "length_m": 8.68,
@@ -4975,7 +4975,7 @@
         "w_tiles": 2,
         "h_tiles": 2
       },
-      "notes": " source model b_usaGuardBunkerWithSilverConcertina_v01_wip",
+      "notes": " source model b_usaGuardBunkerWithSilverConcertina_v01_wip | scale 1.0: guard bunker was 19 m wide; real size ~10 m",
       "faction": "usa"
     },
     "undergroundWorkshop@usa": {

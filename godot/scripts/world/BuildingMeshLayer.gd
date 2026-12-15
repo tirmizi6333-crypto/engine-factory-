@@ -43,6 +43,7 @@ class _Rig:
 	var node: Node3D
 	var anim: AnimationPlayer
 	var def_id: String = ""
+	var key: String = ""
 	var clip: String = ""
 	var oneshot: bool = false
 	var holding: bool = false
@@ -67,7 +68,7 @@ func setup() -> void:
 
 
 func has_model(def_id: String) -> bool:
-	var spec: _Spec = _specs.get(def_id, null)
+	var spec: _Spec = _any_spec(def_id)
 	return spec != null and spec.ready
 
 
@@ -99,7 +100,7 @@ func sync(viewer: int, dt: float) -> void:
 		if b.is_empty() or not bool(b.get("alive", false)) or bool(b.get("ghost", false)):
 			_begin_corpse(id, rec)
 			continue
-		if str(b.def_id) != rec.def_id:
+		if str(b.def_id) != rec.def_id or _key_for(str(b.def_id), int(b.owner)) != rec.key:
 			_drop.append(int(id))
 			continue
 		alive += 1
@@ -115,7 +116,7 @@ func sync(viewer: int, dt: float) -> void:
 		if not bool(b.get("alive", false)) or bool(b.get("ghost", false)):
 			continue
 		var def_id := str(b.def_id)
-		if not has_model(def_id):
+		if _key_for(def_id, int(b.owner)) == "":
 			continue
 		var bid := int(b.id)
 		if _rec.has(bid):
@@ -216,7 +217,8 @@ func _share_resources(root: Node) -> void:
 
 
 func _adopt(b: Dictionary, viewer: int, step: float) -> bool:
-	var spec: _Spec = _specs.get(str(b.def_id), null)
+	var key := _key_for(str(b.def_id), int(b.owner))
+	var spec: _Spec = _specs.get(key, null)
 	if spec == null or not spec.ready:
 		return false
 	var node := _make_node(spec, _owner_color(int(b.owner)))
@@ -228,6 +230,7 @@ func _adopt(b: Dictionary, viewer: int, step: float) -> bool:
 	rec.node = node
 	rec.anim = _find_anim(node)
 	rec.def_id = str(b.def_id)
+	rec.key = key
 	rec.owner = int(b.owner)
 	_rec[int(b.id)] = rec
 	_update_live(rec, b, viewer, step)
@@ -250,7 +253,7 @@ func _make_node(spec: _Spec, color: Color) -> Node3D:
 
 
 func _update_live(rec: _Rig, b: Dictionary, viewer: int, step: float) -> void:
-	var spec: _Spec = _specs[rec.def_id]
+	var spec: _Spec = _specs[rec.key]
 	var owner := int(b.owner)
 	if owner != rec.owner:
 		rec.owner = owner
@@ -311,7 +314,7 @@ func _tick_corpse(id: int, rec: _Rig, viewer: int, step: float) -> void:
 	var show := _visible_at(rec.owner, rec.x, rec.y, viewer)
 	rec.node.visible = show
 	if rec.anim != null and not rec.anim.is_playing() and not rec.holding:
-		var spec: _Spec = _specs.get(rec.def_id, null)
+		var spec: _Spec = _specs.get(rec.key, null)
 		if spec != null:
 			_hold(rec, spec, "destroyed")
 	elif show:
@@ -322,7 +325,7 @@ func _begin_corpse(id: int, rec: _Rig) -> void:
 	if _corpses >= CORPSE_CAP:
 		_drop.append(id)
 		return
-	var spec: _Spec = _specs.get(rec.def_id, null)
+	var spec: _Spec = _specs.get(rec.key, null)
 	if spec == null or str(spec.anims.get("destroyed", "")) == "":
 		_drop.append(id)
 		return
@@ -523,3 +526,46 @@ func _clear_all() -> void:
 	_rec.clear()
 	_corpses = 0
 	_drop.clear()
+
+
+# ---------------------------------------------------------------------------
+# Faction variants: a factory entry "<def_id>@<faction>" (e.g. "miner@usa")
+# wins over the plain "<def_id>" entry for units owned by that faction.
+# ---------------------------------------------------------------------------
+
+func _faction_of(owner: int) -> String:
+	var state := _state()
+	if owner < 0 or state.is_empty():
+		return ""
+	var players: Array = state.get("players", [])
+	if owner < players.size() and players[owner] is Dictionary:
+		return str((players[owner] as Dictionary).get("faction", ""))
+	return ""
+
+
+## Spec key for this def_id and owner, or "" when nothing can be drawn.
+func _key_for(def_id: String, owner: int) -> String:
+	var faction := _faction_of(owner)
+	if faction != "":
+		var variant := "%s@%s" % [def_id, faction]
+		var vs: _Spec = _specs.get(variant, null)
+		if vs != null and vs.ready:
+			return variant
+	var spec: _Spec = _specs.get(def_id, null)
+	if spec != null and spec.ready:
+		return def_id
+	return ""
+
+
+## Plain entry, else any faction variant (for per-def queries such as height).
+func _any_spec(def_id: String) -> _Spec:
+	var spec: _Spec = _specs.get(def_id, null)
+	if spec != null and spec.ready:
+		return spec
+	var prefix := def_id + "@"
+	for key in _specs.keys():
+		if str(key).begins_with(prefix):
+			var vs: _Spec = _specs[key]
+			if vs != null and vs.ready:
+				return vs
+	return null

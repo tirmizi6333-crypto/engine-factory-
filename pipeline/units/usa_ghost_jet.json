@@ -1,0 +1,88 @@
+{
+  "priority": "P2",
+  "version": 1,
+  "status": "wip",
+  "ingest_script": "glb_ingest_ext.py",
+  "showcase_actions": [],
+  "drop_objects": [],
+  "drop_collections": [],
+  "action_map": {},
+  "rest_action": null,
+  "keep_textures": true,
+  "skip_reduce": true,
+  "sprite_supersample": 2,
+  "sprite_samples": 8,
+  "sprite_clip_ok": [],
+  "team_materials": [],
+  "deployed_strip": false,
+  "sprite_pivot_forward_m": 0.0,
+  "sprites": false,
+  "preview_8dir": true,
+  "pose_sheet": true,
+  "pose_sheet_script": "/home/user/efwork/pipeline/tools/pose_sheet_actions.py",
+  "glb_checks": {
+    "plus_z_forward_extent": false
+  },
+  "unit_key": "usa_ghost_jet",
+  "game_id": "usaGhostJet",
+  "title": "USA ghostJet",
+  "model_name": "Meshy USA_u_ghostJet_14405tris",
+  "category": "unit",
+  "domain": "vehicle",
+  "prefix": "u",
+  "unit_class": "aircraft",
+  "rig_mode": "vehicle",
+  "drop_subfolder": "01_units/aircraft",
+  "rig": "usaGhostJet_Rig",
+  "body_bone": "hull",
+  "footprint_objects": [
+    "hull"
+  ],
+  "skip_actions": [
+    "deploy",
+    "undeploy",
+    "fire"
+  ],
+  "tri_target": 7600,
+  "tri_budget": 8000,
+  "sprite_class": "truck",
+  "sprite_name": "usaGhostJet",
+  "game_length_m": 19,
+  "preview_ortho_m": 24.7,
+  "preview_target_z": 2.28,
+  "honesty_note": "Hull rig; landing-gear wheels spin if detected. Propellers are fused/too small to rig.",
+  "manifest_note": "Meshy USA_u_ghostJet_14405tris; {tris} tris; engine factory batch 3",
+  "source": {
+    "type": "glb",
+    "path": "/mnt/project-files/new-order/models/usa-batch2/USA_u_ghostJet_14405tris.glb",
+    "real_size": {
+      "mode": "length_m",
+      "value_m": 19
+    },
+    "forward_axis": "-X",
+    "origin": "base_bbox_centre",
+    "origin_band_m": [
+      0.0,
+      0.6
+    ],
+    "predecimate_tris": 140000,
+    "pivots": {},
+    "bake": {
+      "size": 2048,
+      "mr_size": 1024,
+      "normal_size": 2048,
+      "extrusion": 0.095,
+      "max_ray": 0.0,
+      "margin": 6
+    },
+    "crumb_frac": 0.0,
+    "rotors": false,
+    "wheel_detect": {
+      "min_faces": 60,
+      "ground_tol_m": 0.285,
+      "min_diam_m": 0.3,
+      "max_diam_frac": 0.6,
+      "round_tol": 0.3
+    }
+  }
+}
